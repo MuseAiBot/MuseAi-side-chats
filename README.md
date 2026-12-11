@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-side-chats&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-side-chats banner" />
 # MuseAi-side-chats
+
+![Side Chats](assets/hero.svg)
 > A dark, animated static guide to organizing Muse side chats, pinning what matters, and never losing a conversation.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
