@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-side-chats
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "A dark, animated static guide to organizing Muse side chats, pinning what matters, and never losing a conversation."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-side-chats"
+url: "https://museaibot.github.io/MuseAi-side-chats/"
+license: MIT
+keywords:
+  - side
+  - chats
+  - muse-ai
+  - museaibot
